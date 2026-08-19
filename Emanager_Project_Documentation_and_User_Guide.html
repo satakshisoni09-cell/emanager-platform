@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Emanager — Project Documentation & User Guide</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+    
+    @page {
+      size: A4;
+      margin: 20mm;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #0B1F3A;
+      background: #FAF9F6;
+      line-height: 1.6;
+      margin: 0;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      padding: 50px;
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(11, 31, 58, 0.08);
+      border: 1px solid #E4E2DC;
+    }
+
+    .header {
+      border-bottom: 2px solid #C6A664;
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      font-weight: 800;
+      color: #0B1F3A;
+    }
+
+    .brand span {
+      color: #C6A664;
+    }
+
+    .sub-brand {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #5B6478;
+      font-weight: 700;
+    }
+
+    .meta-badge {
+      background: rgba(198, 166, 100, 0.15);
+      color: #C6A664;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid rgba(198, 166, 100, 0.3);
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      color: #0B1F3A;
+      margin-top: 0;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      color: #0B1F3A;
+      border-left: 4px solid #C6A664;
+      padding-left: 12px;
+      margin-top: 36px;
+      margin-bottom: 16px;
+    }
+
+    h3 {
+      font-size: 15px;
+      color: #0B1F3A;
+      margin-top: 20px;
+    }
+
+    p, li {
+      font-size: 13.5px;
+      color: #3A4556;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .code-box {
+      background: #0B1F3A;
+      color: #F4F2EC;
+      padding: 14px 18px;
+      border-radius: 12px;
+      font-family: monospace;
+      font-size: 12px;
+      margin: 12px 0;
+    }
+
+    .info-card {
+      background: #FAF9F6;
+      border: 1px solid #E4E2DC;
+      border-radius: 16px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+
+    .btn-print {
+      background: #0B1F3A;
+      color: #FFFFFF;
+      border: none;
+      padding: 12px 24px;
+      font-size: 14px;
+      font-weight: 700;
+      border-radius: 12px;
+      cursor: pointer;
+      float: right;
+      margin-bottom: 20px;
+    }
+
+    .btn-print:hover {
+      background: #C6A664;
+      color: #0B1F3A;
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        padding: 0;
+      }
+      .container {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+        max-width: 100%;
+      }
+      .btn-print {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <button class="btn-print" onclick="window.print()">🖨️ Print / Save as PDF</button>
+
+  <div class="container">
+    <div class="header">
+      <div>
+        <div class="brand">E<span>manager</span></div>
+        <div class="sub-brand">Event Management & RSVP Platform</div>
+      </div>
+      <div class="meta-badge">Evaluation Project</div>
+    </div>
+
+    <h1>Project Documentation & Complete User Guide</h1>
+    <p><strong>Submitted By:</strong> Satakshi Soni &nbsp;|&nbsp; <strong>Evaluation Company:</strong> Pratinik Infotech</p>
+    <p><strong>Tech Stack:</strong> React 18, Vite, Tailwind CSS, Node.js, Express, MongoDB Atlas, Better Auth</p>
+
+    <h2>1. Executive Project Summary</h2>
+    <p>
+      <strong>Emanager</strong> is a full-stack, production-grade event management platform supporting both personal celebrations (weddings, birthday parties, receptions, anniversaries, baby showers) and professional events (technology summits, masterclasses, corporate expos, concerts).
+    </p>
+
+    <h2>2. Key Features & Capabilities</h2>
+    <ul>
+      <li><strong>Public Event Catalog:</strong> Real-time keyword search across titles, descriptions, and venues.</li>
+      <li><strong>Dynamic Category Bar:</strong> Category pills bar featuring preset and custom admin categories.</li>
+      <li><strong>RSVP Booking Flow:</strong> Live seat counter, client-side input validation, and printable ticket pass.</li>
+      <li><strong>Admin Portal (/admin/*):</strong> Session-guarded panel with email/password and Google OAuth.</li>
+      <li><strong>Event Lifecycle Management:</strong> Full CRUD (Create, Edit, Delete events with custom categories).</li>
+      <li><strong>Registrations Inspector:</strong> Attendee guest list viewer with 1-Click CSV export.</li>
+      <li><strong>Security Enhancements:</strong> Rate limiting, NoSQL regex sanitization, and strict CORS locking.</li>
+    </ul>
+
+    <h2>3. Visitor / Attendee User Guide</h2>
+    <ol>
+      <li><strong>Open Platform:</strong> Navigate to <code>http://localhost:5173/</code> to view the hero banner and featured events.</li>
+      <li><strong>Explore & Filter:</strong> Click <em>Explore Events</em> to search by keywords or select category pills.</li>
+      <li><strong>View Details:</strong> Click <em>View Details</em> on any event to see schedule, venue, and description.</li>
+      <li><strong>Register:</strong> Fill in Full Name, Email, Phone, and Ticket Count in the booking sidebar.</li>
+      <li><strong>Confirmation Pass:</strong> View instant green confirmation ticket pass and click <em>Print Confirmation Pass</em> to save as PDF.</li>
+    </ol>
+
+    <h2>4. Admin / Event Manager User Guide</h2>
+    <ol>
+      <li><strong>Log In:</strong> Go to <code>http://localhost:5173/admin/login</code> and sign in with:
+        <div class="code-box">
+          Email: admin@eventmanager.com<br>
+          Password: AdminPassword123!
+        </div>
+      </li>
+      <li><strong>Dashboard:</strong> View live metrics for total events published and guest registrations.</li>
+      <li><strong>Manage Events:</strong> Click <em>Events Management</em> to publish new events, edit pricing/seats, or delete events.</li>
+      <li><strong>Guest List & CSV Export:</strong> Click <em>Registrations View</em>, select an event, and click <em>Export Attendees as CSV</em>.</li>
+    </ol>
+
+    <div class="info-card">
+      <h3>🔐 Admin Reviewer Credentials</h3>
+      <p><strong>Admin URL:</strong> http://localhost:5173/admin/login</p>
+      <p><strong>Email:</strong> admin@eventmanager.com &nbsp;|&nbsp; <strong>Password:</strong> AdminPassword123!</p>
+    </div>
+
+    <p style="text-align: center; margin-top: 40px; font-size: 11px; color: #A9B0BE;">
+      © 2026 Emanager Platform — Developed for Pratinik Infotech Internship Evaluation
+    </p>
+  </div>
+
+</body>
+</html>
